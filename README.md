@@ -14,7 +14,7 @@
 
 ##
 
-![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mourathiago&theme=green)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mourathiago&theme=vue)
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mourathiago/mourathiago/output/github-contribution-grid-snake-dark.svg">
