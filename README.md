@@ -14,6 +14,16 @@
 
 ##
 
+&nbsp;
+&nbsp;
+
+<div align="center">  
+  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=mourathiago&show_icons=true&count_private=true&hide_border=true&title_color=2FA132&icon_color=2FA132&text_color=c9d1d9&bg_color=0d1117" alt="Thiago github stats" /> 
+  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mourathiago&layout=compact&hide_border=true&title_color=2FA132&text_color=2FA132&bg_color=0d1117" />
+</div>
+
+<br>
+
 ![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mourathiago&theme=vue)
 
 <picture align="center">
